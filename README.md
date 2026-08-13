@@ -75,4 +75,4 @@ More lab notes and screenshots will be added as I work through Prioritization, P
 
 ---
 
-*Built while studying for the Qualys VMDR certification. Connect with me on [LinkedIn] for progress updates.*
+*Built while studying for the Qualys VMDR certification. Connect with me on [LinkedIn](https://www.linkedin.com/in/eunicechibuike) for progress updates.*
